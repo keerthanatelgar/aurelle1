@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELLE | In Motion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+  <div class="wipe" id="wipe" aria-hidden="true"></div>
+  <button class="motion" id="motion"></button>
+
+  <header>
+    <a class="logo" href="#home">AURELLE</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page" data-page="home">
+      <section class="hero">
+        <div>
+          <h1>Skin that feels<br><em id="word">radiant</em></h1>
+          <p>Calm, considered care for every day.</p>
+          <a class="btn" href="#collections">Shop the collection</a>
+        </div>
+        <div class="stage"><div class="ring" id="ring"></div></div>
+      </section>
+      <div class="ribbon"><div>Cleanse ✦ Treat ✦ Moisturise ✦ Protect ✦ Cleanse ✦ Treat ✦ Moisturise ✦ Protect ✦ Cleanse ✦ Treat ✦ Moisturise ✦ Protect ✦</div></div>
+      <div class="ribbon back"><div>Aloe ✦ Oat ✦ Honey ✦ Rose ✦ Aloe ✦ Oat ✦ Honey ✦ Rose ✦ Aloe ✦ Oat ✦ Honey ✦ Rose ✦ Aloe ✦ Oat ✦ Honey ✦ Rose ✦</div></div>
+      <section class="ritual">
+        <div class="screen" id="screen"></div>
+        <div>
+          <h2>Your ritual</h2>
+          <div id="steps"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="page" data-page="collections">
+      <h2>Skincare collections</h2>
+      <div class="grid" id="products"></div>
+    </section>
+
+    <section class="page" data-page="product"><div class="detail" id="detail"></div></section>
+
+    <section class="page" data-page="ingredients">
+      <h2>Ingredient universe</h2>
+      <div class="system" id="system"><div class="core" id="info">Tap an ingredient</div></div>
+    </section>
+
+    <section class="page" data-page="reviews">
+      <h2>Customer reviews</h2>
+      <p class="sub">Placeholders for genuine customer reviews.</p>
+      <div class="deck" id="deck">
+        <blockquote>[Review about texture]<cite>Customer name</cite></blockquote>
+        <blockquote>[Review about daily use]<cite>Customer name</cite></blockquote>
+        <blockquote>[Review about packaging]<cite>Customer name</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="page" data-page="about">
+      <h2>About the brand</h2>
+      <p class="sub">AURELLE is a concept brand built on calm rituals.</p>
+      <div class="grid">
+        <div class="box"><h3>Simplicity</h3><p>Fewer, considered steps.</p></div>
+        <div class="box"><h3>Clarity</h3><p>Plain information about ingredients.</p></div>
+        <div class="box"><h3>Ritual</h3><p>A moment worth repeating.</p></div>
+      </div>
+    </section>
+
+    <section class="page" data-page="contact">
+      <h2>Contact us</h2>
+      <p class="sub">hello@aurelle.example</p>
+      <form class="box" id="form">
+        <input placeholder="Your name" aria-label="Your name" required>
+        <input type="email" placeholder="Your email" aria-label="Your email" required>
+        <textarea rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+        <button class="btn">Send message</button>
+        <p id="msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>AURELLE · Concept website</footer>
+  <script src="script.js"></script>
+</body>
+</html>
